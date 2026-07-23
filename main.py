@@ -21,6 +21,8 @@ from agent.profiler import (
 )
 from api.routes import router
 
+import utils.transport
+import utils.session
 # Configure structured logging once at startup.
 configure_logging()
 
